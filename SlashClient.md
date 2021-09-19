@@ -2,20 +2,20 @@
 The SlashClient provides support for Application Commands of all types.
 
 # Documentation
-A SlashClient instance has the following properties:
+A [SlashClient](#Constructor) instance has the following properties:
   * autocommit
   * message_commands (set[MessageCommand])
   * slash_commands   (set[SlashCommand  ])
   * user_commands    (set[UserCommand   ])
 ---
-  * async delete
-  * async get_application_commands
-  * async get_raw_app_commands
-  * @message_command
-  * async update
-  * @user_command
-  * async register
-  * @slash_command
+  * [async delete](#async-delete)
+  * [async get_application_commands](#get_application_commands)
+  * [async get_raw_app_commands](#get_raw_app_commands)
+  * [@message_command](message_command)
+  * [async update](#async-update)
+  * [@user_command](#user_command)
+  * [async register](#async-register)
+  * [@slash_command](#slash_command)
 
 ## Constructor
 (autocommit : bool = True,**options)
