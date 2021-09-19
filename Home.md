@@ -3,7 +3,7 @@ This library serves as an extension of [discord.py](https://github.com/Rapptz/di
 It is notable that this library does not change the code of discord.py in any way and can therefore be used with any new fork of discord.py which doesn't change things too much.
 
 # Content
-* SlashClient
+* [SlashClient](../SlashClient)
   * Decorators
     * @slash_command
     * @user_command
