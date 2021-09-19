@@ -8,7 +8,7 @@ A SlashClient instance has the following properties:
   * slash_commands   (set[SlashCommand  ])
   * user_commands    (set[UserCommand   ])
 ---
-  * [async delete](#async%20delete)
+  * async delete
   * async get_application_commands
   * async get_raw_app_commands
   * @message_command
