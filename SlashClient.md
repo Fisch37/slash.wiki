@@ -11,7 +11,7 @@ A [SlashClient](#Constructor) instance has the following properties:
   * [async delete](#async-delete)
   * [async get_application_commands](#async-get_application_commands)
   * [async get_raw_app_commands](#async-get_raw_app_commands)
-  * [@message_command](message_command)
+  * [@message_command](#message_command)
   * [async update](#async-update)
   * [@user_command](#user_command)
   * [async register](#async-register)
