@@ -25,7 +25,7 @@ A [SlashClient](#Constructor) instance has the following properties:
 ## async delete
 (command : Command)
 
-Simpler version of `BaseCommand.delete`. Requires the Command to be identified (more on Commands page)
+Simpler version of [`BaseCommand.delete`](../Commands#async-delete). Requires the Command to be identified (more on Commands page)
 * command: The command to delete
 
 ## async get_application_commands
@@ -65,7 +65,7 @@ The function will get passed a discord.User or discord.Member object representin
 ## async register
 (command : Command) -> Command
 
-Simplified version of BaseCommand.register. Registers the given command to the Discord API so that it can be used by the end user.
+Simplified version of [`BaseCommand.register`](../Commands#async-register). Registers the given command to the Discord API so that it can be used by the end user.
 * command: The command to be registered.
 
 ## @slash_command
