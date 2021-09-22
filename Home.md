@@ -45,7 +45,7 @@ Very importantly the following rules apply:
 + Your command **cannot** have any options.
 
 ## Message Commands
-These are the same as [User Commands](#User_Commands), but selected through a message instead.
+These are the same as [User Commands](#user-commands), but selected through a message instead.
 Therefore, the [decorator](SlashClient#message_command) will pass a `discord.Message` object as well.
 
 ---
