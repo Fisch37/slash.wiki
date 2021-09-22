@@ -17,6 +17,7 @@ It is notable that this library does not change the code of discord.py in any wa
 # Introduction to Commands
 Application Commands are the new way Discord intents users to communicate with your bot.
 These come with a whole new GUI which is why I wanted to show how these commands work.
+Your bot will only be able to respond to a command **once**. After that discord.py provides an `Interaction.followup` Webhook.
 
 **NOTE**: All Application Commands have to be answered withing **3 seconds**. If your application takes longer than that, you will have to defer the interaction to verify that it was received.
 ## Slash Commands
@@ -32,7 +33,20 @@ Here a little demonstration of the Slash Command UI:
 
 As can be seen in the 2nd picture, it is possible to provide a list from which the user can choose one option. Other calls are prohibited by the API.
 
-Your bot will only be able to respond to a command **once**. After that discord.py provides an `Interaction.followup` Webhook.
+## User Commands
+These are very different from Slash Commands. They can only be used on Desktop at the moment and can be called via a UI:
+
+![Well, right click on a user and go to the Apps Section](https://i.imgur.com/r4X36cz.png)
+
+As can be seen, User Commands are called with a selected user. When using the [SlashClient.user_command](SlashClient#user_command) your function will get passed a `discord.User` object additionally to the `discord.Interaction` object.
+Very importantly the following rules apply:
++ The name of your User Command may include special characters and upper-case letters.
++ Your command **cannot** have a description.
++ Your command **cannot** have any options.
+
+## Message Commands
+These are the same as [User Commands](#User_Commands), but selected through a message instead.
+Therefore, the [decorator](SlashClient#message_command) will pass a `discord.Message` object as well.
 
 ---
 This library was developed by Fisch37 (a surprise, really). Forks are of course allowed, but in no way is permission granted to distribute this as your own work.
