@@ -72,9 +72,9 @@ Simplified version of [`BaseCommand.register`](../Commands#async-register). Regi
 (name : str, description : str, descriptions : Optional[Iterable[str]], options : Optional[CommandOptions], guild : Optional[discord.Guild])
 
 Decorator which sets up the function below to be a slash command.
-The function will get passed the neccessary arguments either specified via `options` or the _advanced slash command system_ (Needs hyperlink)
+The function will get passed the neccessary arguments either specified via `options` or the [advanced slash command system](./Advanced-Slash-Command-System)
 * name: The name of the command
 * description: The description of the command
-* descriptions: Descriptions of the command arguments. Only neccessary with _advanced slash command system_
-* options: The options for the command. If set, this will deactivate the _advanced slash command system_
+* descriptions: Descriptions of the command arguments. Only neccessary with [advanced slash command system](./Advanced-Slash-Command-System)
+* options: The options for the command. If set, this will deactivate the [advanced slash command system](./Advanced-Slash-Command-System)
 * guild: Either a discord.Guild object or an integer representing the guild the command is for. This may also be left unused which means the command will be global.
